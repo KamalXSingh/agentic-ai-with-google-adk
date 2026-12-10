@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Google ADK local data
+.adk/
+
+# Testing cache
+.pytest_cache/
+
+# IDE settings
+.vscode/
+.idea/
